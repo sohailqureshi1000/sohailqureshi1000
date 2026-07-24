@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0526,50:4c1d95,100:7c3aed&height=250&section=header&text=Hi%20There,%20I'm%20Sohail%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Undergraduate%20|%20AI/ML%20Enthusiast%20|%20Network%20Security&descAlignY=55&descSize=18"/>
 
@@ -273,4 +271,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
