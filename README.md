@@ -13,7 +13,7 @@
 <img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 
 - 🎓 BSCS Undergraduate at **Air University, Islamabad**
-- 💼 Interning at **Arch Technologies** — building network security tools
+- 💼 Interning at **FlyRank AI** — building Full stack AI web Apps
 - 🧠 Exploring **AI/ML** and modern **full-stack web development**
 - 🔐 Strong foundation in **network security**, Python, and C++
 - 🌙 Currently running a self-directed **30-Day DSA Challenge in C++**
